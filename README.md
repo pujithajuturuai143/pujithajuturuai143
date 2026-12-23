@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Pujitha Reddy
 
-<!--
-**pujithajuturuai143/pujithajuturuai143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analytics with Agentic AI Intern @ Global Quest Technologies | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science (CAI'27) - Gates Institute of Technology, Gooty
+📊 Learning Data Analytics with Agentic AI
+💻 Currently working on SQL, MySQL, Python, Data Analysis & Data Visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- SQL | MySQL
+- Python | C
+- Data Analytics | Data Visualization
+- AI & ML Basics
+
+### 📫 Connect with me
+- LinkedIn: linkedin.com/in/pujitha-reddy143
+- GitHub: github.com/pujithajuturuai143
+
+> I don't just write queries - I find answers hidden inside data.
